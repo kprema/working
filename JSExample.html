@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function array_into_chunks(array, size) {
+        const arr = [];
+        for (let i = 0; i < array.length; i += size) {
+          const chunk = array.slice(i, i + size);
+          arr.push(chunk);
+        }
+        return arr;
+      }
+      const array = [1, 6, 7, 3, 5, 9, 4];
+      console.log(array_into_chunks(array, 2));
+    </script>
+  </body>
+</html>
